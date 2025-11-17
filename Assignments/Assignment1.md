@@ -29,6 +29,7 @@ Additionally, integration with emerging tools like natural language processing (
 ## Supporting Evidence
 
 ### Samples of Work
+
 My GitHub repositories provide concrete examples of my Data Analytics work. For CIDM5310, visit [https://github.com/jim-kinter/CIDM5310](https://github.com/jim-kinter/CIDM5310), where I have Jupyter Notebooks demonstrating Python scripts for data cleaning, PowerBI dashboards for sales analytics, and architecture diagrams for BI systems. A key artifact is a notebook on problem definition, where I sourced public datasets from Kaggle to analyze customer churn, incorporating insights from my construction industry experience.
 
 For CIDM6312, [https://github.com/jim-kinter/CIDM6312](https://github.com/jim-kinter/CIDM6312) includes PowerBI files showcasing storytelling dashboards, such as one visualizing global health trends with interactive filters. It also features Tableau workbooks on good vs. bad design, highlighting redesigns of poorly visualized data, informed by practical applications from my systems development career.
